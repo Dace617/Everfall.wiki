@@ -27,6 +27,16 @@ And thank you to anyone who plays this list. My biggest goal is to spread the fu
 
 ---
 
+# Requirements
+
+A clean, unmodified installation of Dragon's Dogma: Dark Arisen. The game is relatively old, so should run on most systems quite well. Using the SweetFX profile included my PC running the following specs runs at a steady 60fps at 1080p:
+
+* i5 6700k Intel CPU
+* GTX 1070 Graphics card with 8gb VRAM
+* 16 GB RAM
+* Approx. 13GB Hard Drive space is required for the list *including* downloads.
+
+I have been informed AMD Graphics card users can run into certain issues using ENB and the like. If you run into any of these issues or know how to solve them, please let me know.
 
 # Installation
 
