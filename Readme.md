@@ -151,4 +151,4 @@ Please log any bug reports on Github [HERE](https://github.com/Dace617/Everfall/
 
 ---
 
-# General Gameplay information can be found [HERE](https://github.com/Dace617/Everfall/blob/main/Gameplay.md)
+# General Gameplay information can be found [HERE](https://github.com/Dace617/Everfall/wiki/Gameplay)
