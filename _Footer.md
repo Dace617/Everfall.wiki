@@ -1,0 +1,1 @@
+Changelog can be found [Here](https://github.com/Dace617/Everfall/wiki/Changelog)
