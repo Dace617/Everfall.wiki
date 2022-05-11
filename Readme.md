@@ -102,6 +102,7 @@ Among other things, Wabbajack has installed a copy of Mod Organizer 2 for you. T
 2. Mod Organizer 2 will have a dark theme already selected for you. If it does not, something has gone wrong and you will need to start over at the Installing the List section of this document.
 3. A dialogue may appear and ask if you want to associate Mod Organizer with .nxm links. Click Yes. If this dialogue does not appear, it is not an issue and means you’ve likely already done this.
 
+---
 
 ### SweetFX and ENB
 By default, Everfall contains a SweetFX preset [you can find it here](https://www.nexusmods.com/dragonsdogma/mods/49), and two versions of the [Reforged 2](https://www.nexusmods.com/dragonsdogma/mods/437) ENB preset. Please only enable **ONE** of these at a time.
@@ -119,6 +120,9 @@ To Enable SweetFX:
 Please only use either ENB or SweetFX, do not enable both. 
 
 Support for other ENB or SweetFX presets is relatively simple. simply install the preset into Mod Organizer, place it into the SweetFX or ENB category, then place all the files and folders that came with your preset inside a folder called `root` inside the mod. I will provide basic support for this on Discord.
+
+---
+
 
 ## Updating Everfall
 If you are updating Everfall, the process is very similar to installing the list. Make sure you are using the latest version of Wabbajack (it should automatically update itself when you launch the program).
