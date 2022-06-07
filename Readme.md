@@ -109,7 +109,7 @@ Among other things, Wabbajack has installed a copy of Mod Organizer 2 for you. T
 ---
 
 ### SweetFX and ENB
-By default, Everfall contains a SweetFX preset [you can find it here](https://www.nexusmods.com/dragonsdogma/mods/49), and two versions of the [Reforged 2](https://www.nexusmods.com/dragonsdogma/mods/437) ENB preset. Please only enable **ONE** of these at a time.
+By default, Everfall contains a SweetFX preset [you can find it here](https://www.nexusmods.com/dragonsdogma/mods/49), and two versions of the [Reforged 2](https://www.nexusmods.com/dragonsdogma/mods/437) ENB preset. Please only enable **ONE** of these at a time. Please note AMD hardware users may have issues running the ENB.
 
 To enable ENB:
 * Scroll down in Mod Organizer until you see the section titled `ENB (DISABLE SWEETFX IF YOU USE THIS)` 
@@ -124,6 +124,8 @@ To Enable SweetFX:
 Please only use either ENB or SweetFX, do not enable both. 
 
 Enabling an ENB can result in slightly longer load times, there's nothing I can do about this unfortunately.
+
+If you enable the ENB please adjust your in game Graphics Settings on the main menu to have: Anti-aliasing set to none, HDR set to High, and Depth of Field turned on. You will also need around 8-10 brightness set on the brightness slider (this will vary according to your monitor settings and other factors, please adjust until you can see the game well.)
 
 Support for other ENB or SweetFX presets is relatively simple. simply install the preset into Mod Organizer, place it into the SweetFX or ENB category, then place all the files and folders that came with your preset inside a folder called `root` inside the mod. I will provide basic support for this on Discord.
 
