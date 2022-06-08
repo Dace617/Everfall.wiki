@@ -25,6 +25,7 @@ The general gameplay for Dragon's Dogma: Dark Arisen remains largely unchanged.
 * Carry capacity has been lightly increased across all weight classes. This should remove some tedium from weight management while still keeping it a factor.
 * Stamina drain while sprinting has been halved, I feel like this restriction was a bit too steep especially while traveling Gransys, It should have little effect on combat but make traveling much easier.
 * [LDKSuperDante's A Fortress Besieged Quest Improved Boss Fight](https://www.nexusmods.com/dragonsdogma/mods/683) changes up one of the more lackluster boss fights in the original game.
+* [aralana's Unlocked Manse](https://www.nexusmods.com/dragonsdogma/mods/696) allows you to visit the Blighted Manse without doing a specific character's questline. Should allow more open gameplay options.
 
 ## The Armor and Weapons
 
