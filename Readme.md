@@ -126,11 +126,7 @@ To Enable SweetFX:
 * Scroll down in Mod Organizer until you see the section titled `SweetFX (DISABLE RESHADE AND ENB IF YOU USE THIS)`
 * In this section you will see a mod titled `Sweet FX`, Click the box to the left of this to enable it.
 
-To Enable Reshade:
-* Scroll down in Mod Organizer until you see the section titled `Reshade (DISABLE SWEET FX AND ENB IF YOU USE THIS)`
-* In this section you will see a mod titled `With Fire -ReShade-`, click the box to the left of this to enable it.
-
-Please only use *ONLY ONE* of the Reshade, SweetFX or ENB options. **do not enable multiple**. 
+Please only use *ONLY ONE* of the SweetFX or ENB options. **do not enable multiple**. 
 
 Enabling an ENB can result in slightly longer load times, there's nothing I can do about this unfortunately.
 
