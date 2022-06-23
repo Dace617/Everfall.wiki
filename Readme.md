@@ -44,6 +44,8 @@ I have been informed AMD Graphics card users can run into certain issues using E
 
 In order to install Everfall, it is required that you have an unmodified installation of Dragon's Dogma: Dark Arisen installed through Steam. Currently only the Steam version is supported, as the GoG version is outdated in comparison.
 
+Where possible please ensure Dragon's Dogma: Dark Arisen is not installed in a Steam Library that is located in your ProgramFiles or other windows protected location. Basic information on doing so can be found [here](https://help.steampowered.com/en/faqs/view/4BD4-4528-6B2E-8327)
+
 If you are installing Dragon's Dogma: Dark Arisen for the first time before playing this list: Please run the game to the main menu once before installing the list.
 
 If you have Dragon's Dogma: Dark Arisen installed prior to installing this list please note the following:
