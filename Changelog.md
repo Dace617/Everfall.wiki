@@ -1,4 +1,5 @@
 ## 1.4 Changelog
+
 * Removals:
  - With Fire! reshade preset
  - Reforged ENB Presets
