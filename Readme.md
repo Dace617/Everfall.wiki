@@ -11,9 +11,7 @@ Welcome to Everfall, enjoy your time playing.
 Everfall was initially created as a passion project to share with people what I enjoy about the game Dragon's Dogma: Dark Arisen.
 The list aims to improve upon the base given in the game already and fix a number of bugs and issues I, personally, have when playing Dragon's Dogma. You won't find sweeping world changes, or overpowered cheat mods that trivialize many of the games mechanics. You should find a solid, lightly improved, and hopefully enjoyable experience playing Dragon's Dogma with quite a few quality of life and visually appealing mods that perhaps are confusing for you to package together yourself.
 
-I do have larger plans for this modlist. In an ideal situation I would enjoy including some sprawling changes to the gameplay or enemies found in the world, sadly, the mods required to meet this vision don't exist. The ones that do don't quite fit my vision for this game. So I will endevour to improve this list over time and possibly even learn to mod the game myself so that I can finally deliver on my vision for the game.
-
-For now I hope you enjoy what I've provided, even if it is rather simple and largely similar to the original game.
+I hope you enjoy what I've provided, even if it is rather simple and largely similar to the original game.
 
 ## Remarks and Thanks
 
@@ -29,14 +27,13 @@ And thank you to anyone who plays this list. My biggest goal is to spread the fu
 
 # Requirements
 
-A clean, unmodified installation of Dragon's Dogma: Dark Arisen. The game is relatively old, so should run on most systems quite well. Using the SweetFX or ENB profile included my PC running the following specs runs at a steady 60fps at 1080p:
+A clean, unmodified installation of Dragon's Dogma: Dark Arisen. The game is relatively old, so should run on most systems quite well. My PC running the following specs runs at a steady 60fps at 1080p:
 
 * i5 6700k Intel CPU
 * GTX 1070 Graphics card with 8gb VRAM
 * 16 GB RAM
 * Approx. 13GB Hard Drive space is required for the list *including* downloads.
 
-I have been informed AMD Graphics card users can run into certain issues using ENB and the like. If you run into any of these issues please try disabling the ENB or SweetFX preset first. If you know any workarounds for AMD users, please let me know.
 
 # Installation
 
@@ -53,6 +50,7 @@ If you have Dragon's Dogma: Dark Arisen installed prior to installing this list 
 In order to ensure you have an unmodified copy of the game installed, please use Steam's Verify function to restore your game files to their original state. You can find information on how to do this [HERE](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB).
 
 If you would like to keep any modified game files, please back them up before you do this step.
+
 
 ---
 
@@ -110,37 +108,10 @@ Among other things, Wabbajack has installed a copy of Mod Organizer 2 for you. T
 
 ---
 
-### SweetFX, Reshade and ENB
-By default, Everfall contains: 
-* A SweetFX preset [you can find it here](https://www.nexusmods.com/dragonsdogma/mods/49) 
-* Two versions of the [Reforged 2](https://www.nexusmods.com/dragonsdogma/mods/437) ENB preset. 
-* A Reshade preset [With Fire - Brighter preset](https://www.nexusmods.com/dragonsdogma/mods/227)
+### Reshade 
+Unlike previous versions of the modlist, Everfall now ships with a simple default Reshade preset. This is to remove performance issues that arose using the ENB binaries and presets. The Reshade preset is enabled by default. You can remove it by disabling the tick box to the left of the `Modern and Clean Dragon's Dogma Reshade` mod under the Reshade category.
 
-Please only enable **ONE** of these at a time. Please note AMD hardware users may have issues running the ENB.
-
-To enable ENB:
-* Scroll down in Mod Organizer until you see the section titled `ENB (DISABLE RESHADE AND SWEET FX IF YOU USE THIS)` 
-* In this section you will see three mods, the first is the `ENB (ENABLE THIS AND A PRESET BELOW)` the next two are the two different versions of the Reforged 2 preset.
-* Click the check box to the left of the ENB mod, so it displays a check mark. Then do the same for **ONE** of either Reforged 2 or Reforged 2 Lite
-Reforged 2 Lite should be used if you would still like an ENB but using the Reforged 2 preset causes performance issues for you.
-
-To Enable SweetFX:
-* Scroll down in Mod Organizer until you see the section titled `SweetFX (DISABLE RESHADE AND ENB IF YOU USE THIS)`
-* In this section you will see a mod titled `Sweet FX`, Click the box to the left of this to enable it.
-
-To Enable Reshade:
-
-Scroll down in Mod Organizer until you see the section titled `Reshade (DISABLE SWEET FX AND ENB IF YOU USE THIS)`
-In this section you will see a mod titled `With Fire -ReShade-`, click the box to the left of this to enable it.
-
-Please only use *ONLY ONE* of the SweetFX, Reshade or ENB options. **do not enable multiple**. 
-
-Enabling an ENB can result in slightly longer load times, there's nothing I can do about this unfortunately.
-
-If you enable the ENB please adjust your in game Graphics Settings on the main menu to have: Anti-aliasing set to none, HDR set to High, and Depth of Field turned on. You will also need around 8-10 brightness set on the brightness slider (this will vary according to your monitor settings and other factors, please adjust until you can see the game well.)
-
-Support for other ENB, Reshade or SweetFX presets is relatively simple. simply install the preset into Mod Organizer, place it into the SweetFX or ENB category, then place all the files and folders that came with your preset inside a folder called `root` inside the mod. I will provide basic support for this on Discord.
-
+Due to the rather technical nature of chaining DLL files with the Agnostic Dragon renderer mod I can only provide limited support with installing other ENB or reshade presets. But I am happy to assist as much as I can on Discord.
 ---
 
 
@@ -155,8 +126,9 @@ If you are updating Everfall, the process is very similar to installing the list
 5. The image on screen should change to the Everfall logo. Now, the second and third fields need to be filled out.
 6. Click the three dots in the second (middle) box. Navigate to the Everfall folder you previously installed the list to.
 7. The third (bottom) box will automatically populate using the folder you just selected. This third box tells you where all of the mods will be downloaded. If you have hard drive limitations, you may change this to another folder on another hard drive by clicking the three dots in this box and selecting a new folder.
+8. If you are prompted to overwrite, confirm that this is what you want to do by ticking the Overwrite checkbox.
 8. Click the play/right arrow button to begin the installation.
-9. If you are prompted to overwrite, confirm that this is what you want to do by clicking the Confirm button.
+
 
 ## A note on existing save files
 
@@ -193,7 +165,7 @@ Please refer to modifying the list in the Gameplay document if you would like in
 
 ### Bug Reporting
 
-Please log any bug reports using the form [HERE](https://form.asana.com/?k=Yu0mirRqBJ_JWCt5E4V3Yg&d=1202685114827965). Alternatively you can contact me on Discord. Using the form will guarantee I see the issue.
+Please contact me on Discord.
 
 ---
 
