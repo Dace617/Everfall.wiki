@@ -1,3 +1,17 @@
+## 1.4 Changelog
+* Removals:
+ - With Fire! reshade preset
+ - Reforged ENB Presets
+ - Sweet FX preset
+* Changes:
+ - Adjusted the audio file for the Title screen, in slightly higher quality
+ - Adjusted the audio files for the End of Struggle battle music.
+ - Adjusted the Rift Crystal rewards for most quests, for those that do not use online features you should get plenty of rift crystals just by doing quests now.
+ - Adjusted the overall EXP curve to require much less EXP particularly before level 50
+* Additions:
+ - Modern and Clean Dragons Dogma Reshade
+ - Optional enable for a much Steeper EXP curve, Ideal for higher level or Hard Mode characters.
+
 ## 1.3 Changelog
 
 Added - 
