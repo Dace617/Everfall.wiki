@@ -112,6 +112,7 @@ Among other things, Wabbajack has installed a copy of Mod Organizer 2 for you. T
 Unlike previous versions of the modlist, Everfall now ships with a simple default Reshade preset. This is to remove performance issues that arose using the ENB binaries and presets. The Reshade preset is enabled by default. You can remove it by disabling the tick box to the left of the `Modern and Clean Dragon's Dogma Reshade` mod under the Reshade category.
 
 Due to the rather technical nature of chaining DLL files with the Agnostic Dragon renderer mod I can only provide limited support with installing other ENB or reshade presets. But I am happy to assist as much as I can on Discord.
+
 ---
 
 
