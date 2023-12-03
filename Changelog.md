@@ -1,3 +1,6 @@
+## 1.4.1 Changelog
+- Fixed the crash with the End of Struggle audio replacer.
+
 ## 1.4 Changelog
 
 Removals:
