@@ -1,3 +1,6 @@
+## 1.4.2 Changelog
+- Teeny tiny update to change how the pawn names are rendered by default. They now show in front of the Player Character at all times. 
+
 ## 1.4.1 Changelog
 - Fixed the crash with the End of Struggle audio replacer.
 
