@@ -1,3 +1,7 @@
+## 1.4.3 Changelog
+- Fixed the body textures, the cleaned/upscaled textures should now show on both the character creation screen and in game. This has come at the cost of some substantial file size changes. If your game is crashing please try to load it a few times.
+- Fixed a download link to prevent errors installing.
+
 ## 1.4.2 Changelog
 - Teeny tiny update to change how the pawn names are rendered by default. They now show in front of the Player Character at all times. 
 
