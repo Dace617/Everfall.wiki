@@ -6,7 +6,7 @@ Everfall is (currently) a very simple mod list. You won't find any crazy, sweepi
 
 The visual mods included in the list are largely overhauls to the Arisen's character model as well as a few simple upgrades to the game's UI.
 
-* [LDKSuperDante's Cleaner Body Textures](https://www.nexusmods.com/dragonsdogma/mods/473) has been used to overhaul the Arisen's skin textures for both male and female characters.
+* [Roxahris' Resampled Skin Textures](https://www.nexusmods.com/dragonsdogma/mods/29/) has been used to overhaul the Arisen's skin textures for both male and female characters.
 * [Lukasborn13's Megahair and Beards](https://www.nexusmods.com/dragonsdogma/mods/467) overhauls the hair and beards for the Arisen.
 * [vj88's Custom GUI Textures and Icons](https://www.nexusmods.com/dragonsdogma/mods/97) overhauls the vast majority of UI features in the game.
 * [weaktofire's Vignette Remover](https://www.nexusmods.com/dragonsdogma/mods/99) removes the vignette from the edges of the screen.
