@@ -166,7 +166,7 @@ Please refer to modifying the list in the Gameplay document if you would like in
 
 ### Bug Reporting
 
-Please contact me on Discord.
+Please fill in a bug report using this [Form](https://forms.clickup.com/9003061110/f/8c9zkvp-382/HI7K3LO9VTZN46L36N). Alternatively you can contact me in the support channels on the Discord.
 
 ---
 
